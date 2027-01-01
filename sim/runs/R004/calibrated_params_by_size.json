@@ -1,0 +1,320 @@
+{
+ "benign_base": [
+  "s1_benign",
+  "s6_short_preflight"
+ ],
+ "by_size": {
+  "4": {
+   "E4": {
+    "L": 2.35,
+    "achieved_rate": 0.24722222222222223,
+    "rate_at_L1": 0.40888888888888875,
+    "reached_target": true
+   },
+   "E5": {
+    "L": 0.25,
+    "achieved_rate": 0.14666666666666672,
+    "rate_at_L1": 0.1969444444444443,
+    "reached_target": true
+   },
+   "v1.0a": {
+    "L": 0.85,
+    "achieved_rate": 0.22416666666666663,
+    "rate_at_L1": 0.16166666666666674,
+    "reached_target": true
+   },
+   "v1.0b": {
+    "L": 0.8,
+    "achieved_rate": 0.23388888888888879,
+    "rate_at_L1": 0.1411111111111111,
+    "reached_target": true
+   },
+   "v1.1": {
+    "L": 0.85,
+    "achieved_rate": 0.22916666666666663,
+    "rate_at_L1": 0.1627777777777778,
+    "reached_target": true
+   },
+   "v2A": {
+    "L": 0.45,
+    "achieved_rate": 0.24666666666666667,
+    "rate_at_L1": 0.08250000000000002,
+    "reached_target": true
+   },
+   "v2B": {
+    "L": 0.45,
+    "achieved_rate": 0.24583333333333338,
+    "rate_at_L1": 0.07722222222222219,
+    "reached_target": true
+   },
+   "v2C": {
+    "L": 0.3,
+    "achieved_rate": 0.24527777777777782,
+    "rate_at_L1": 0.04277777777777771,
+    "reached_target": true
+   },
+   "v2C-noC3": {
+    "L": 0.25,
+    "achieved_rate": 0.24500000000000005,
+    "rate_at_L1": 0.03833333333333329,
+    "reached_target": true
+   },
+   "v2C-noC7": {
+    "L": 0.3,
+    "achieved_rate": 0.24833333333333343,
+    "rate_at_L1": 0.04305555555555549,
+    "reached_target": true
+   }
+  },
+  "5": {
+   "E4": {
+    "L": 2.35,
+    "achieved_rate": 0.244222222222222,
+    "rate_at_L1": 0.4177777777777777,
+    "reached_target": true
+   },
+   "E5": {
+    "L": 0.25,
+    "achieved_rate": 0.14955555555555528,
+    "rate_at_L1": 0.20333333333333287,
+    "reached_target": true
+   },
+   "v1.0a": {
+    "L": 0.85,
+    "achieved_rate": 0.22755555555555518,
+    "rate_at_L1": 0.16555555555555518,
+    "reached_target": true
+   },
+   "v1.0b": {
+    "L": 0.8,
+    "achieved_rate": 0.2266666666666663,
+    "rate_at_L1": 0.14133333333333303,
+    "reached_target": true
+   },
+   "v1.1": {
+    "L": 0.85,
+    "achieved_rate": 0.23222222222222189,
+    "rate_at_L1": 0.16733333333333295,
+    "reached_target": true
+   },
+   "v2A": {
+    "L": 0.45,
+    "achieved_rate": 0.24755555555555564,
+    "rate_at_L1": 0.08533333333333316,
+    "reached_target": true
+   },
+   "v2B": {
+    "L": 0.45,
+    "achieved_rate": 0.24466666666666664,
+    "rate_at_L1": 0.0855555555555554,
+    "reached_target": true
+   },
+   "v2C": {
+    "L": 0.35,
+    "achieved_rate": 0.24044444444444413,
+    "rate_at_L1": 0.05355555555555547,
+    "reached_target": true
+   },
+   "v2C-noC3": {
+    "L": 0.3,
+    "achieved_rate": 0.23777777777777753,
+    "rate_at_L1": 0.04111111111111105,
+    "reached_target": true
+   },
+   "v2C-noC7": {
+    "L": 0.35,
+    "achieved_rate": 0.2426666666666663,
+    "rate_at_L1": 0.053777777777777695,
+    "reached_target": true
+   }
+  },
+  "6": {
+   "E4": {
+    "L": 2.4,
+    "achieved_rate": 0.240925925925926,
+    "rate_at_L1": 0.4081481481481481,
+    "reached_target": true
+   },
+   "E5": {
+    "L": 0.25,
+    "achieved_rate": 0.14870370370370384,
+    "rate_at_L1": 0.19444444444444453,
+    "reached_target": true
+   },
+   "v1.0a": {
+    "L": 0.8,
+    "achieved_rate": 0.24759259259259245,
+    "rate_at_L1": 0.16425925925925938,
+    "reached_target": true
+   },
+   "v1.0b": {
+    "L": 0.8,
+    "achieved_rate": 0.22444444444444445,
+    "rate_at_L1": 0.14370370370370375,
+    "reached_target": true
+   },
+   "v1.1": {
+    "L": 0.85,
+    "achieved_rate": 0.2274074074074073,
+    "rate_at_L1": 0.163888888888889,
+    "reached_target": true
+   },
+   "v2A": {
+    "L": 0.45,
+    "achieved_rate": 0.2483333333333333,
+    "rate_at_L1": 0.08685185185185192,
+    "reached_target": true
+   },
+   "v2B": {
+    "L": 0.45,
+    "achieved_rate": 0.2418518518518517,
+    "rate_at_L1": 0.07777777777777778,
+    "reached_target": true
+   },
+   "v2C": {
+    "L": 0.35,
+    "achieved_rate": 0.2387037037037037,
+    "rate_at_L1": 0.05333333333333332,
+    "reached_target": true
+   },
+   "v2C-noC3": {
+    "L": 0.3,
+    "achieved_rate": 0.243888888888889,
+    "rate_at_L1": 0.04462962962962963,
+    "reached_target": true
+   },
+   "v2C-noC7": {
+    "L": 0.35,
+    "achieved_rate": 0.242037037037037,
+    "rate_at_L1": 0.05425925925925923,
+    "reached_target": true
+   }
+  },
+  "7": {
+   "E4": {
+    "L": 2.35,
+    "achieved_rate": 0.24571428571428544,
+    "rate_at_L1": 0.42015873015873,
+    "reached_target": true
+   },
+   "E5": {
+    "L": 0.25,
+    "achieved_rate": 0.14507936507936475,
+    "rate_at_L1": 0.20111111111111066,
+    "reached_target": true
+   },
+   "v1.0a": {
+    "L": 0.8,
+    "achieved_rate": 0.24142857142857121,
+    "rate_at_L1": 0.15936507936507902,
+    "reached_target": true
+   },
+   "v1.0b": {
+    "L": 0.75,
+    "achieved_rate": 0.24238095238095203,
+    "rate_at_L1": 0.14126984126984096,
+    "reached_target": true
+   },
+   "v1.1": {
+    "L": 0.8,
+    "achieved_rate": 0.2434920634920632,
+    "rate_at_L1": 0.16285714285714248,
+    "reached_target": true
+   },
+   "v2A": {
+    "L": 0.45,
+    "achieved_rate": 0.24904761904761902,
+    "rate_at_L1": 0.09714285714285693,
+    "reached_target": true
+   },
+   "v2B": {
+    "L": 0.45,
+    "achieved_rate": 0.24825396825396823,
+    "rate_at_L1": 0.08587301587301568,
+    "reached_target": true
+   },
+   "v2C": {
+    "L": 0.35,
+    "achieved_rate": 0.23936507936507906,
+    "rate_at_L1": 0.051269841269841174,
+    "reached_target": true
+   },
+   "v2C-noC3": {
+    "L": 0.3,
+    "achieved_rate": 0.24047619047619018,
+    "rate_at_L1": 0.04571428571428564,
+    "reached_target": true
+   },
+   "v2C-noC7": {
+    "L": 0.35,
+    "achieved_rate": 0.2441269841269838,
+    "rate_at_L1": 0.05301587301587292,
+    "reached_target": true
+   }
+  }
+ },
+ "grid": [
+  0.25,
+  0.3,
+  0.35,
+  0.4,
+  0.45,
+  0.5,
+  0.55,
+  0.6,
+  0.65,
+  0.7,
+  0.75,
+  0.8,
+  0.85,
+  0.9,
+  0.95,
+  1.0,
+  1.05,
+  1.1,
+  1.15,
+  1.2,
+  1.25,
+  1.3,
+  1.35,
+  1.4,
+  1.45,
+  1.5,
+  1.55,
+  1.6,
+  1.65,
+  1.7,
+  1.75,
+  1.8,
+  1.85,
+  1.9,
+  1.95,
+  2.0,
+  2.05,
+  2.1,
+  2.15,
+  2.2,
+  2.25,
+  2.3,
+  2.35,
+  2.4,
+  2.45,
+  2.5,
+  2.55,
+  2.6,
+  2.65,
+  2.7,
+  2.75,
+  2.8,
+  2.85,
+  2.9,
+  2.95,
+  3.0
+ ],
+ "h_fixed": 4.0,
+ "seeds": [
+  1000,
+  1049
+ ],
+ "target": 0.25
+}

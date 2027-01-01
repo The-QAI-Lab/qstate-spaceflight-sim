@@ -1,0 +1,147 @@
+QAI-NC-26
+QAI Lab Non-Commercial, No-AI-Extraction License, Version 1.1, Research Edition (2027)
+
+Copyright (c) 2026-2027 QAI Lab. All rights reserved except as granted below.
+
+Short version (the legal text below controls):
+  * Anyone may use it, change it and share it, free of charge, for research and study only.
+  * Nobody may sell it, charge for it, or build a paid product or service on it without written permission.
+  * Nobody may use it, its source, or its outputs to train, tune, distill or clone AI models, or ask an AI
+    to reverse-engineer or reimplement it, without written permission.
+
+This is a source-available license. It is NOT an Open Source Initiative (OSI) approved license, and the
+Software is not "open source" under the Open Source Definition, because it restricts commercial use and
+certain fields of endeavor. Please describe it as "source-available" or "free for research use".
+
+------------------------------------------------------------------------------------------------------------
+1. DEFINITIONS
+------------------------------------------------------------------------------------------------------------
+"Software"      The work distributed with this License: source code, documentation, data, analysis plans,
+                records, figures, models and model weights, and any version or portion of them distributed
+                by QAI Lab under this License.
+"Licensor"      QAI Lab (Quantum Athletic Intelligence Lab).
+"You"           The individual or entity exercising rights under this License. If You act for an
+                organization, You confirm You have authority to bind it.
+"Research Purpose"
+                Non-commercial work to advance knowledge in a field, namely academic or scientific research,
+                peer review, reproduction of published results, and study and teaching, whether done by an
+                individual, university, government laboratory or agency, or non-profit organization.
+                Obtaining a grant, fellowship, scholarship or salary for such work is NOT commercial.
+"Commercial Use"
+                Any use by or for a for-profit company's business, any use directed toward commercial advantage
+                or monetary compensation, and any activity described in Section 4.
+"AI System"     Any machine-learning model, large language model, code-generation model, agent, or
+                automated system that learns from, is conditioned on, or generates content from data.
+"Derivative"    A modification of, or work based on, the Software.
+
+------------------------------------------------------------------------------------------------------------
+2. GRANT OF RIGHTS
+------------------------------------------------------------------------------------------------------------
+Subject to Your compliance with this License, the Licensor grants You a worldwide, royalty-free,
+non-exclusive, non-transferable, revocable license, for Research Purposes only, to:
+  (a) run and use the Software;
+  (b) copy, study and modify the Software;
+  (c) distribute unmodified or modified copies of the Software to others, free of charge, provided the
+      recipient receives this License and You comply with Section 6.
+
+------------------------------------------------------------------------------------------------------------
+3. WHAT YOU MAY DO (clarifications)
+------------------------------------------------------------------------------------------------------------
+  (a) Run the Software in a lab, department or institution, including on shared institutional servers.
+  (b) Publish papers, theses or reports about Your use of the Software, including criticism and
+      replication results, with attribution (Section 6).
+  (c) Recover genuine out-of-pocket hosting costs inside Your own institution without profit or margin.
+
+------------------------------------------------------------------------------------------------------------
+4. COMMERCIAL RESTRICTIONS
+------------------------------------------------------------------------------------------------------------
+Any use that is not a Research Purpose needs the Licensor's prior written permission. Without a separate
+written commercial license from the Licensor, You may NOT:
+  (a) sell, resell, rent, lease, sublicense, or charge any fee for the Software or any Derivative;
+  (b) offer the Software or a Derivative as a hosted, managed, "as-a-service" or subscription product, or
+      charge for access to it or to any feature of it (including paywalling, tiering, or usage fees);
+  (c) bundle or embed the Software or a Derivative in a product, service or offering that is sold or
+      monetized, including consulting deliverables that ship the Software to a client;
+  (d) use the Software in the business operations of a for-profit entity;
+  (e) use the Software or its outputs to provide a paid service to third parties;
+  (f) monetize the Software indirectly, for example through advertising, data brokerage, or affiliate or
+      referral fees.
+
+------------------------------------------------------------------------------------------------------------
+5. NO AI TRAINING, EXTRACTION OR AI-ASSISTED REVERSE ENGINEERING
+------------------------------------------------------------------------------------------------------------
+Without the Licensor's prior written permission, You may NOT, and may not permit others to:
+  (a) use the Software, its source code, documentation, data, or outputs, in whole or in part, to train,
+      pre-train, fine-tune, distill, evaluate-for-training, align, or otherwise improve any AI System, or to
+      build, enrich or augment any dataset for that purpose;
+  (b) submit the Software's source code, schema, or documentation to an AI System for the purpose of
+      reverse engineering, cloning, reimplementing, "clean-room" re-creating, translating into another
+      language or framework, or otherwise producing a functionally equivalent or competing work;
+  (c) use an AI System to generate, from the Software, a work that substitutes for the Software or that
+      would not be permitted if made by hand under this License;
+  (d) scrape, crawl or bulk-download the Software, its repository or documentation for any purpose in
+      (a)-(c), or ignore machine-readable opt-out signals (robots.txt, ai.txt, X-Robots-Tag, and similar)
+      that the Software or its repository publishes.
+Permitted AI use: You may use an AI coding assistant to help You understand, review, debug, or modify the
+Software for Your own Research Purpose, but only where (i) the provider is contractually or by
+settings barred from retaining Your inputs/outputs for training, and (ii) the result is not a work
+prohibited by (b) or (c).
+Nothing here restricts the Licensor.
+
+------------------------------------------------------------------------------------------------------------
+6. CONDITIONS: ATTRIBUTION AND NOTICES
+------------------------------------------------------------------------------------------------------------
+  (a) Keep this LICENSE and the NOTICE file with every copy or Derivative You distribute.
+  (b) Retain copyright and license notices, and cite QAI Lab and any associated paper in published work
+      that uses the Software.
+  (c) Mark modified files as changed and do not imply the Licensor endorses Your Derivative.
+  (d) Derivatives must be distributed under this same License (no relicensing or sublicensing).
+  (e) The names "QAI Lab", "Q-STATE", "Q-AIM" and "QAI-NC-26" are identifiers of the Licensor. This License
+      grants no trademark rights beyond accurately naming the original project.
+
+------------------------------------------------------------------------------------------------------------
+7. CONTRIBUTIONS
+------------------------------------------------------------------------------------------------------------
+If You submit a contribution (pull request, patch, issue text, data) to the Licensor's repository, You
+(a) keep Your copyright; (b) represent that You have the right to submit it; and (c) grant the Licensor a
+perpetual, worldwide, irrevocable, royalty-free, sublicensable license to use, modify, distribute and
+relicense Your contribution, including in the Licensor's own commercial or private editions. Submitting a
+contribution does not grant You any commercial rights in the Software.
+
+------------------------------------------------------------------------------------------------------------
+8. THIRD-PARTY COMPONENTS AND DATA
+------------------------------------------------------------------------------------------------------------
+Third-party libraries (for example NumPy) and third-party data summaries (for example ANSUR II body-size
+statistics, and any third-party code, datasets or base models) remain under their own terms, which are not
+changed by this License.
+
+------------------------------------------------------------------------------------------------------------
+9. TERMINATION
+------------------------------------------------------------------------------------------------------------
+This License ends automatically if You breach it. If the breach is Your first and You cure it within 30
+days of notice or of discovering it, Your rights are reinstated. Otherwise rights are not reinstated without
+the Licensor's written permission. On termination You must stop using and delete the Software. Sections 4,
+5, 8, 9, 10 and 11 survive termination.
+
+------------------------------------------------------------------------------------------------------------
+10. NO WARRANTY; LIMITATION OF LIABILITY
+------------------------------------------------------------------------------------------------------------
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, AND NON-INFRINGEMENT. THE SOFTWARE IS NOT A MEDICAL DEVICE AND MUST NOT BE USED FOR DIAGNOSIS, CLINICAL DECISIONS,
+CREW CERTIFICATION, OR JUDGMENTS ABOUT ANY REAL PERSON. TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE
+LICENSOR AND CONTRIBUTORS ARE NOT LIABLE FOR ANY CLAIM, DAMAGES OR LOSS ARISING FROM THE SOFTWARE OR ITS USE.
+
+------------------------------------------------------------------------------------------------------------
+11. GENERAL
+------------------------------------------------------------------------------------------------------------
+  (a) Permissions and commercial licenses: to request permission under Section 5 or a commercial license,
+      contact the Licensor through an issue in the official repository.
+  (b) If any provision is unenforceable, the remainder stays in effect and the provision is enforced to the
+      maximum extent permitted.
+  (c) This License is the entire agreement about the Software between You and the Licensor and may be
+      updated by the Licensor for future versions; a version You already received remains under the
+      version it was received with.
+  (d) Reserved rights: all rights not expressly granted are reserved by the Licensor.
+
+QAI-NC-26 v1.1 - the identifier "QAI-NC-26" may be used in SPDX-style notices as:
+  SPDX-License-Identifier: LicenseRef-QAI-NC-26-1.1

@@ -1,0 +1,368 @@
+# P06 run ledger (append-only; never edit past entries — add a correction entry instead)
+
+## R001 — calibrate — 2026-12-18 21:11
+- authorized by: Amendment 13
+- reason: Calibrate the Escalate level per estimator to 0.25 false Escalates per person-month on benign dev seeds (pre-registered rule).
+- seeds: development 1000-1049
+- status/outcome: L chosen for 10 estimators; v2C, v2C ablations and E5 at the grid floor 0.25 with achieved rate below target
+- code digest: `020bbf72bdf07b6780d95d0a6d905796d695a41020306d6e9c8bc84fc158ca81`
+- parameter and spec files:
+  - calibrated_params.json: `9fb58a6ca12b175a185fcec796431fd9153167d9530b8cda247dbda6e8de354e`
+  - scales_dev.json: `f276bbb6f29a4b7f215387a737469a9e359872c449e87772101d7cadbefc3c26`
+  - priors_dev.json: `b7562bb8ff180aa761840adad420bdc86ba9df38f866e50bb1d757ff5a716178`
+  - parameters_fixed.md: `89a7d714c87bb22c97bf4fbf0b6a33b794c945606e5e0bb7785ca533483b88d9`
+  - simulation_prereg_FROZEN_2026-12-16.md: `9330c30bff90338ec80b014bcb57ecf33f8026207c1b52b9155bb6744f4dd39a`
+- outputs:
+  - calibrated_params.json: `9fb58a6ca12b175a185fcec796431fd9153167d9530b8cda247dbda6e8de354e`
+- code files:
+  - analyze_eval.py: `60d104babff1e000…`
+  - calibrate.py: `3014e28be475292b…`
+  - config.py: `d4512cf9e3814cbb…`
+  - estimators.py: `47652e15c26d9147…`
+  - evaluate.py: `82325937f0ab472b…`
+  - generator.py: `bb3ad1d4e6dabad6…`
+  - make_priors.py: `1c7046210d528136…`
+  - qaim_v11.py: `03be2f1f0ad9a9df…`
+  - qaim_v2a.py: `7c7b96d8c9101fde…`
+  - qaim_v2b.py: `d1e6d6c92ec69536…`
+  - qaim_v2c.py: `fcde8a719a9b33cb…`
+  - registry.py: `15fc4394b39e048a…`
+  - run_eval.py: `982cb08a00193f5b…`
+  - runlog.py: `f6f8f1d60de29523…`
+  - scoring.py: `8df1cb6a5e72ef93…`
+  - tests/make_golden.py: `8536e7931316218f…`
+  - tests/test_estimators.py: `c20c7b8b0c2dcf47…`
+  - tests/test_generator.py: `fc5d53544042b6ab…`
+  - tests/test_scoring.py: `bd3786beae365dbf…`
+  - tests/test_sensitivity.py: `36b8addff4d030eb…`
+  - tests/test_v11.py: `04941db063a9508a…`
+  - tests/test_v2a.py: `1662dc195e46b3d5…`
+  - tests/test_v2b.py: `883f2244d307bad4…`
+  - tests/test_v2c.py: `691a5ec818eff34f…`
+  - tiers.py: `8c9d21ca8c288d95…`
+- notes: BACKFILLED on 2026-12-18 after the run, from the files on disk; the code hashes below were taken afterwards (code files other than calibrate.py's path handling, run_eval.py's CLI, runlog.py, config.py's confirm-seed block and analyze_eval.py's path argument were not edited between the runs). A 1-seed smoke test and one failed launch (module path) preceded it; neither produced values.
+
+## R002 — scales — 2026-12-18 21:11
+- authorized by: Amendment 13
+- reason: One scale factor per estimator and deviation on development seeds for the secondary standardized RMSE.
+- seeds: development 1000-1049, 15 scenarios
+- status/outcome: scales frozen
+- code digest: `020bbf72bdf07b6780d95d0a6d905796d695a41020306d6e9c8bc84fc158ca81`  (unchanged since previous entry)
+- parameter and spec files:
+  - calibrated_params.json: `9fb58a6ca12b175a185fcec796431fd9153167d9530b8cda247dbda6e8de354e`
+  - scales_dev.json: `f276bbb6f29a4b7f215387a737469a9e359872c449e87772101d7cadbefc3c26`
+  - priors_dev.json: `b7562bb8ff180aa761840adad420bdc86ba9df38f866e50bb1d757ff5a716178`
+  - parameters_fixed.md: `89a7d714c87bb22c97bf4fbf0b6a33b794c945606e5e0bb7785ca533483b88d9`
+  - simulation_prereg_FROZEN_2026-12-16.md: `9330c30bff90338ec80b014bcb57ecf33f8026207c1b52b9155bb6744f4dd39a`
+- outputs:
+  - scales_dev.json: `f276bbb6f29a4b7f215387a737469a9e359872c449e87772101d7cadbefc3c26`
+- code files:
+  - analyze_eval.py: `60d104babff1e000…`
+  - calibrate.py: `3014e28be475292b…`
+  - config.py: `d4512cf9e3814cbb…`
+  - estimators.py: `47652e15c26d9147…`
+  - evaluate.py: `82325937f0ab472b…`
+  - generator.py: `bb3ad1d4e6dabad6…`
+  - make_priors.py: `1c7046210d528136…`
+  - qaim_v11.py: `03be2f1f0ad9a9df…`
+  - qaim_v2a.py: `7c7b96d8c9101fde…`
+  - qaim_v2b.py: `d1e6d6c92ec69536…`
+  - qaim_v2c.py: `fcde8a719a9b33cb…`
+  - registry.py: `15fc4394b39e048a…`
+  - run_eval.py: `982cb08a00193f5b…`
+  - runlog.py: `f6f8f1d60de29523…`
+  - scoring.py: `8df1cb6a5e72ef93…`
+  - tests/make_golden.py: `8536e7931316218f…`
+  - tests/test_estimators.py: `c20c7b8b0c2dcf47…`
+  - tests/test_generator.py: `fc5d53544042b6ab…`
+  - tests/test_scoring.py: `bd3786beae365dbf…`
+  - tests/test_sensitivity.py: `36b8addff4d030eb…`
+  - tests/test_v11.py: `04941db063a9508a…`
+  - tests/test_v2a.py: `1662dc195e46b3d5…`
+  - tests/test_v2b.py: `883f2244d307bad4…`
+  - tests/test_v2c.py: `691a5ec818eff34f…`
+  - tiers.py: `8c9d21ca8c288d95…`
+- notes: BACKFILLED on 2026-12-18 after the run, from the files on disk; the code hashes below were taken afterwards (code files other than calibrate.py's path handling, run_eval.py's CLI, runlog.py, config.py's confirm-seed block and analyze_eval.py's path argument were not edited between the runs).
+
+## R003 — eval — 2026-12-18 21:11
+- authorized by: Amendment 13
+- reason: The single pre-registered evaluation run: 15 scenarios plus 6 robustness scenarios, 10 estimators plus v1.1 at placeholders.
+- seeds: evaluation 5000-5199 (first and only use before this ledger)
+- status/outcome: Amendment 5 bar NOT MET (criterion 1 fails; 2, 3, 4 met)
+- code digest: `020bbf72bdf07b6780d95d0a6d905796d695a41020306d6e9c8bc84fc158ca81`  (unchanged since previous entry)
+- parameter and spec files:
+  - calibrated_params.json: `9fb58a6ca12b175a185fcec796431fd9153167d9530b8cda247dbda6e8de354e`
+  - scales_dev.json: `f276bbb6f29a4b7f215387a737469a9e359872c449e87772101d7cadbefc3c26`
+  - priors_dev.json: `b7562bb8ff180aa761840adad420bdc86ba9df38f866e50bb1d757ff5a716178`
+  - parameters_fixed.md: `89a7d714c87bb22c97bf4fbf0b6a33b794c945606e5e0bb7785ca533483b88d9`
+  - simulation_prereg_FROZEN_2026-12-16.md: `9330c30bff90338ec80b014bcb57ecf33f8026207c1b52b9155bb6744f4dd39a`
+- outputs:
+  - eval_records.json: `e54bbec39753def86cad02531bccb6e5ce49e6e28ac60acc4235bb5f6643a82b`
+  - results_eval.md: `87ffaee489e1f3d7697c7d4e778e8a2309a4ca960c5f0f9addb67e6f0b5cfa9a`
+- code files:
+  - analyze_eval.py: `60d104babff1e000…`
+  - calibrate.py: `3014e28be475292b…`
+  - config.py: `d4512cf9e3814cbb…`
+  - estimators.py: `47652e15c26d9147…`
+  - evaluate.py: `82325937f0ab472b…`
+  - generator.py: `bb3ad1d4e6dabad6…`
+  - make_priors.py: `1c7046210d528136…`
+  - qaim_v11.py: `03be2f1f0ad9a9df…`
+  - qaim_v2a.py: `7c7b96d8c9101fde…`
+  - qaim_v2b.py: `d1e6d6c92ec69536…`
+  - qaim_v2c.py: `fcde8a719a9b33cb…`
+  - registry.py: `15fc4394b39e048a…`
+  - run_eval.py: `982cb08a00193f5b…`
+  - runlog.py: `f6f8f1d60de29523…`
+  - scoring.py: `8df1cb6a5e72ef93…`
+  - tests/make_golden.py: `8536e7931316218f…`
+  - tests/test_estimators.py: `c20c7b8b0c2dcf47…`
+  - tests/test_generator.py: `fc5d53544042b6ab…`
+  - tests/test_scoring.py: `bd3786beae365dbf…`
+  - tests/test_sensitivity.py: `36b8addff4d030eb…`
+  - tests/test_v11.py: `04941db063a9508a…`
+  - tests/test_v2a.py: `1662dc195e46b3d5…`
+  - tests/test_v2b.py: `883f2244d307bad4…`
+  - tests/test_v2c.py: `691a5ec818eff34f…`
+  - tiers.py: `8c9d21ca8c288d95…`
+- notes: BACKFILLED on 2026-12-18 after the run, from the files on disk; the code hashes below were taken afterwards (code files other than calibrate.py's path handling, run_eval.py's CLI, runlog.py, config.py's confirm-seed block and analyze_eval.py's path argument were not edited between the runs).
+
+## R004 — recalibrate_crew — 2026-12-19 16:52
+- authorized by: Amendment 15
+- reason: Secondary analysis of Amendment 15: recalibrate the Escalate level per crew size on development seeds with the Amendment 13 rule.
+- seeds: development 1000-1049
+- status/outcome: L per estimator and crew size written
+- code digest: `998f6da5ca602876e225efc535637bd9822c0a01cb7976a976d6d218aa16cf71`  (CHANGED since previous entry)
+- parameter and spec files:
+  - calibrated_params.json: `9fb58a6ca12b175a185fcec796431fd9153167d9530b8cda247dbda6e8de354e`
+  - scales_dev.json: `f276bbb6f29a4b7f215387a737469a9e359872c449e87772101d7cadbefc3c26`
+  - priors_dev.json: `b7562bb8ff180aa761840adad420bdc86ba9df38f866e50bb1d757ff5a716178`
+  - parameters_fixed.md: `0c07d11e9c1556042f158ad4a51aa5ba71a73b424a1f8f7f014eab24bf3b10fd`
+  - simulation_prereg_FROZEN_2026-12-16.md: `9330c30bff90338ec80b014bcb57ecf33f8026207c1b52b9155bb6744f4dd39a`
+- outputs:
+  - runs/R004/calibrated_params_by_size.json: `987a6e4837aa2fd65ba62560355d0c97527bd12ff1a59f50ca220c344506e68d`
+- code files:
+  - analyze_eval.py: `60d104babff1e000…`
+  - calibrate.py: `3014e28be475292b…`
+  - config.py: `b2d4f91aeaaef4f0…`
+  - estimators.py: `47652e15c26d9147…`
+  - evaluate.py: `82325937f0ab472b…`
+  - generator.py: `0c9941e0894988f7…`
+  - make_priors.py: `1c7046210d528136…`
+  - qaim_v11.py: `03be2f1f0ad9a9df…`
+  - qaim_v2a.py: `7c7b96d8c9101fde…`
+  - qaim_v2b.py: `d1e6d6c92ec69536…`
+  - qaim_v2c.py: `fcde8a719a9b33cb…`
+  - recalibrate_crew.py: `18d92c00133212b8…`
+  - registry.py: `15fc4394b39e048a…`
+  - run_eval.py: `17533003c08d09d3…`
+  - runlog.py: `f6f8f1d60de29523…`
+  - scoring.py: `8df1cb6a5e72ef93…`
+  - tests/make_golden.py: `8536e7931316218f…`
+  - tests/test_crewsize.py: `7fdb098f06a7311c…`
+  - tests/test_estimators.py: `c20c7b8b0c2dcf47…`
+  - tests/test_generator.py: `fc5d53544042b6ab…`
+  - tests/test_runlog.py: `f312a228b650d662…`
+  - tests/test_scoring.py: `bd3786beae365dbf…`
+  - tests/test_sensitivity.py: `36b8addff4d030eb…`
+  - tests/test_v11.py: `04941db063a9508a…`
+  - tests/test_v2a.py: `1662dc195e46b3d5…`
+  - tests/test_v2b.py: `883f2244d307bad4…`
+  - tests/test_v2c.py: `691a5ec818eff34f…`
+  - tiers.py: `8c9d21ca8c288d95…`
+
+## R005 — eval — 2026-12-19 18:20
+- authorized by: Amendment 15
+- reason: Confirmatory crew-size family run under Amendment 15: 96 scenarios, seeds 6000-6199, frozen and per-size calibration.
+- seeds: confirmatory 6000-6199
+- status/outcome: 403200 records; score with analyze_eval.py runs/R005
+- code digest: `f7ea9206eeda9c33b6a0f14243a75173aca448eea4ca08bae27d6da15f4c7a1a`  (CHANGED since previous entry)
+- parameter and spec files:
+  - calibrated_params.json: `9fb58a6ca12b175a185fcec796431fd9153167d9530b8cda247dbda6e8de354e`
+  - scales_dev.json: `f276bbb6f29a4b7f215387a737469a9e359872c449e87772101d7cadbefc3c26`
+  - priors_dev.json: `b7562bb8ff180aa761840adad420bdc86ba9df38f866e50bb1d757ff5a716178`
+  - parameters_fixed.md: `0c07d11e9c1556042f158ad4a51aa5ba71a73b424a1f8f7f014eab24bf3b10fd`
+  - simulation_prereg_FROZEN_2026-12-16.md: `9330c30bff90338ec80b014bcb57ecf33f8026207c1b52b9155bb6744f4dd39a`
+- outputs:
+  - runs/R005/eval_records.json: `fa066889947e94df09d4a2b255e2f0ace3000b24b2f183fbbbc12f95b0ce91d8`
+  - calibrated_params.json: `9fb58a6ca12b175a185fcec796431fd9153167d9530b8cda247dbda6e8de354e`
+  - scales_dev.json: `f276bbb6f29a4b7f215387a737469a9e359872c449e87772101d7cadbefc3c26`
+  - runs/R004/calibrated_params_by_size.json: `987a6e4837aa2fd65ba62560355d0c97527bd12ff1a59f50ca220c344506e68d`
+- code files:
+  - analyze_crew.py: `de103ff0fc5b12cc…`
+  - analyze_eval.py: `60d104babff1e000…`
+  - calibrate.py: `3014e28be475292b…`
+  - config.py: `b2d4f91aeaaef4f0…`
+  - estimators.py: `47652e15c26d9147…`
+  - evaluate.py: `82325937f0ab472b…`
+  - generator.py: `0c9941e0894988f7…`
+  - make_priors.py: `1c7046210d528136…`
+  - qaim_v11.py: `03be2f1f0ad9a9df…`
+  - qaim_v2a.py: `7c7b96d8c9101fde…`
+  - qaim_v2b.py: `d1e6d6c92ec69536…`
+  - qaim_v2c.py: `fcde8a719a9b33cb…`
+  - recalibrate_crew.py: `18d92c00133212b8…`
+  - registry.py: `15fc4394b39e048a…`
+  - run_eval.py: `4f6ce7582cfb7a20…`
+  - runlog.py: `f6f8f1d60de29523…`
+  - scoring.py: `8df1cb6a5e72ef93…`
+  - tests/make_golden.py: `8536e7931316218f…`
+  - tests/test_crewsize.py: `7fdb098f06a7311c…`
+  - tests/test_estimators.py: `c20c7b8b0c2dcf47…`
+  - tests/test_generator.py: `fc5d53544042b6ab…`
+  - tests/test_runlog.py: `f312a228b650d662…`
+  - tests/test_scoring.py: `bd3786beae365dbf…`
+  - tests/test_sensitivity.py: `36b8addff4d030eb…`
+  - tests/test_v11.py: `04941db063a9508a…`
+  - tests/test_v2a.py: `1662dc195e46b3d5…`
+  - tests/test_v2b.py: `883f2244d307bad4…`
+  - tests/test_v2c.py: `691a5ec818eff34f…`
+  - tiers.py: `8c9d21ca8c288d95…`
+
+## R006 — diagnose_fa — 2026-12-19 20:22
+- authorized by: Amendment 16  (EXPLORATORY: seeds already used)
+- reason: Exploratory diagnosis of the false-Escalate result on development seeds under Amendment 16.
+- seeds: development 1000-1049
+- status/outcome: diagnosis curves written
+- code digest: `6084db9ffe07dbf4fd55e8eddfe84e29214998f32312e5e1612d51040e966e1f`  (CHANGED since previous entry)
+- parameter and spec files:
+  - calibrated_params.json: `9fb58a6ca12b175a185fcec796431fd9153167d9530b8cda247dbda6e8de354e`
+  - scales_dev.json: `f276bbb6f29a4b7f215387a737469a9e359872c449e87772101d7cadbefc3c26`
+  - priors_dev.json: `b7562bb8ff180aa761840adad420bdc86ba9df38f866e50bb1d757ff5a716178`
+  - parameters_fixed.md: `0c07d11e9c1556042f158ad4a51aa5ba71a73b424a1f8f7f014eab24bf3b10fd`
+  - simulation_prereg_FROZEN_2026-12-16.md: `9330c30bff90338ec80b014bcb57ecf33f8026207c1b52b9155bb6744f4dd39a`
+- outputs:
+  - runs/R006/diagnosis_curves.json: `3b3332c5e965b612ed86f30b0010896b0bf629ceea1ca0052b474b03d2b40a17`
+- code files:
+  - analyze_crew.py: `fc4ebd171a6e1d37…`
+  - analyze_eval.py: `60d104babff1e000…`
+  - calibrate.py: `3014e28be475292b…`
+  - config.py: `b2d4f91aeaaef4f0…`
+  - diagnose_fa.py: `d71bae2702ee7576…`
+  - estimators.py: `47652e15c26d9147…`
+  - evaluate.py: `82325937f0ab472b…`
+  - generator.py: `0c9941e0894988f7…`
+  - make_priors.py: `1c7046210d528136…`
+  - qaim_v11.py: `03be2f1f0ad9a9df…`
+  - qaim_v2a.py: `7c7b96d8c9101fde…`
+  - qaim_v2b.py: `d1e6d6c92ec69536…`
+  - qaim_v2c.py: `fcde8a719a9b33cb…`
+  - recalibrate_crew.py: `18d92c00133212b8…`
+  - registry.py: `15fc4394b39e048a…`
+  - run_eval.py: `4f6ce7582cfb7a20…`
+  - runlog.py: `f6f8f1d60de29523…`
+  - scoring.py: `8df1cb6a5e72ef93…`
+  - tests/make_golden.py: `8536e7931316218f…`
+  - tests/test_crewsize.py: `7fdb098f06a7311c…`
+  - tests/test_estimators.py: `c20c7b8b0c2dcf47…`
+  - tests/test_generator.py: `fc5d53544042b6ab…`
+  - tests/test_runlog.py: `f312a228b650d662…`
+  - tests/test_scoring.py: `bd3786beae365dbf…`
+  - tests/test_sensitivity.py: `36b8addff4d030eb…`
+  - tests/test_v11.py: `04941db063a9508a…`
+  - tests/test_v2a.py: `1662dc195e46b3d5…`
+  - tests/test_v2b.py: `883f2244d307bad4…`
+  - tests/test_v2c.py: `691a5ec818eff34f…`
+  - tiers.py: `8c9d21ca8c288d95…`
+- notes: Exploratory diagnosis; no result changed.
+
+## R007 — diagnose_e4 — 2027-01-01 11:34
+- authorized by: Amendment 17  (EXPLORATORY: seeds already used)
+- reason: Add frozen reference E4 to the matched false-alarm budget comparison
+- seeds: development 1000-1049
+- status/outcome: diagnosis curves and E4 table written
+- code digest: `1c234e0de33e0933e75925a845a8ebcfbe9a77ccc434a7cf4f57317ad2e11b9c`  (CHANGED since previous entry)
+- parameter and spec files:
+  - calibrated_params.json: `9fb58a6ca12b175a185fcec796431fd9153167d9530b8cda247dbda6e8de354e`
+  - scales_dev.json: `f276bbb6f29a4b7f215387a737469a9e359872c449e87772101d7cadbefc3c26`
+  - priors_dev.json: `b7562bb8ff180aa761840adad420bdc86ba9df38f866e50bb1d757ff5a716178`
+  - parameters_fixed.md: `0c07d11e9c1556042f158ad4a51aa5ba71a73b424a1f8f7f014eab24bf3b10fd`
+  - simulation_prereg_FROZEN_2026-12-16.md: `9330c30bff90338ec80b014bcb57ecf33f8026207c1b52b9155bb6744f4dd39a`
+- outputs:
+  - runs/R007/diagnosis_curves.json: `116ab20b4f84e2c77d302e42b4244ea7114b73d837316c8e526a5143dbd8e839`
+  - runs/R007/e4_matched_budget.md: `fb8bbfea06182798012a935b41a11e44cf16c32c9176b39fa94d8e90930142d4`
+- code files:
+  - analyze_crew.py: `fc4ebd171a6e1d37…`
+  - analyze_diagnosis.py: `deb23671fb23470d…`
+  - analyze_eval.py: `60d104babff1e000…`
+  - calibrate.py: `3014e28be475292b…`
+  - config.py: `b2d4f91aeaaef4f0…`
+  - diagnose_e4.py: `7e29244ae6d7ea2a…`
+  - diagnose_fa.py: `d71bae2702ee7576…`
+  - estimators.py: `47652e15c26d9147…`
+  - evaluate.py: `82325937f0ab472b…`
+  - generator.py: `0c9941e0894988f7…`
+  - make_priors.py: `1c7046210d528136…`
+  - qaim_v11.py: `03be2f1f0ad9a9df…`
+  - qaim_v2a.py: `7c7b96d8c9101fde…`
+  - qaim_v2b.py: `d1e6d6c92ec69536…`
+  - qaim_v2c.py: `fcde8a719a9b33cb…`
+  - recalibrate_crew.py: `18d92c00133212b8…`
+  - registry.py: `15fc4394b39e048a…`
+  - run_eval.py: `4f6ce7582cfb7a20…`
+  - runlog.py: `f6f8f1d60de29523…`
+  - scoring.py: `8df1cb6a5e72ef93…`
+  - tests/make_golden.py: `8536e7931316218f…`
+  - tests/test_crewsize.py: `7fdb098f06a7311c…`
+  - tests/test_estimators.py: `c20c7b8b0c2dcf47…`
+  - tests/test_generator.py: `fc5d53544042b6ab…`
+  - tests/test_runlog.py: `f312a228b650d662…`
+  - tests/test_scoring.py: `bd3786beae365dbf…`
+  - tests/test_sensitivity.py: `36b8addff4d030eb…`
+  - tests/test_v11.py: `04941db063a9508a…`
+  - tests/test_v2a.py: `1662dc195e46b3d5…`
+  - tests/test_v2b.py: `883f2244d307bad4…`
+  - tests/test_v2c.py: `691a5ec818eff34f…`
+  - tiers.py: `8c9d21ca8c288d95…`
+- notes: Exploratory; no result changed.
+
+## R008 — diagnose_e4_ext — 2027-01-01 12:24
+- authorized by: Amendment 18  (EXPLORATORY: seeds already used)
+- reason: Post hoc: extend E4 grid so the 0.05 false-alarm budget can be compared
+- seeds: development 1000-1049
+- status/outcome: extended-grid E4 table written
+- code digest: `e385b21878b39ef2c75b8533a9b49f64d62d774425d0d20e15143ca2ee4f5188`  (CHANGED since previous entry)
+- parameter and spec files:
+  - calibrated_params.json: `9fb58a6ca12b175a185fcec796431fd9153167d9530b8cda247dbda6e8de354e`
+  - scales_dev.json: `f276bbb6f29a4b7f215387a737469a9e359872c449e87772101d7cadbefc3c26`
+  - priors_dev.json: `b7562bb8ff180aa761840adad420bdc86ba9df38f866e50bb1d757ff5a716178`
+  - parameters_fixed.md: `0c07d11e9c1556042f158ad4a51aa5ba71a73b424a1f8f7f014eab24bf3b10fd`
+  - simulation_prereg_FROZEN_2026-12-16.md: `9330c30bff90338ec80b014bcb57ecf33f8026207c1b52b9155bb6744f4dd39a`
+- outputs:
+  - runs/R008/diagnosis_curves.json: `ed2a3837296472adaff0d514f65d49eb1620abece485d3be6f28aefe69865c0a`
+  - runs/R008/e4_matched_budget.md: `8c8a56eda8dafe19f8d6b2fe162c07cd814dd2a1003def0191a634432daa71f7`
+- code files:
+  - analyze_crew.py: `fc4ebd171a6e1d37…`
+  - analyze_diagnosis.py: `deb23671fb23470d…`
+  - analyze_eval.py: `60d104babff1e000…`
+  - calibrate.py: `3014e28be475292b…`
+  - config.py: `b2d4f91aeaaef4f0…`
+  - diagnose_e4.py: `7e29244ae6d7ea2a…`
+  - diagnose_e4_ext.py: `0bde7866faa768df…`
+  - diagnose_fa.py: `d71bae2702ee7576…`
+  - estimators.py: `47652e15c26d9147…`
+  - evaluate.py: `82325937f0ab472b…`
+  - generator.py: `0c9941e0894988f7…`
+  - make_priors.py: `1c7046210d528136…`
+  - qaim_v11.py: `03be2f1f0ad9a9df…`
+  - qaim_v2a.py: `7c7b96d8c9101fde…`
+  - qaim_v2b.py: `d1e6d6c92ec69536…`
+  - qaim_v2c.py: `fcde8a719a9b33cb…`
+  - recalibrate_crew.py: `18d92c00133212b8…`
+  - registry.py: `15fc4394b39e048a…`
+  - run_eval.py: `4f6ce7582cfb7a20…`
+  - runlog.py: `f6f8f1d60de29523…`
+  - scoring.py: `8df1cb6a5e72ef93…`
+  - tests/make_golden.py: `8536e7931316218f…`
+  - tests/test_crewsize.py: `7fdb098f06a7311c…`
+  - tests/test_estimators.py: `c20c7b8b0c2dcf47…`
+  - tests/test_generator.py: `fc5d53544042b6ab…`
+  - tests/test_runlog.py: `f312a228b650d662…`
+  - tests/test_scoring.py: `bd3786beae365dbf…`
+  - tests/test_sensitivity.py: `36b8addff4d030eb…`
+  - tests/test_v11.py: `04941db063a9508a…`
+  - tests/test_v2a.py: `1662dc195e46b3d5…`
+  - tests/test_v2b.py: `883f2244d307bad4…`
+  - tests/test_v2c.py: `691a5ec818eff34f…`
+  - tiers.py: `8c9d21ca8c288d95…`
+- notes: POST HOC, exploratory; no result changed.
